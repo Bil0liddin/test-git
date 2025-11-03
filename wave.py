@@ -1,2 +1,3 @@
 a=1
-print(a+10)
+b=39
+print(a+b)
